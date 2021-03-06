@@ -1,7 +1,7 @@
 ![Twilight Forest For Minecraft Bedrock Edition](https://github.com/2190303755/TwilightForest/blob/main/%5BTC%5D%20Resource%20Pack/textures/ui/title.png?raw=true)
 ***
 欢迎来到Minecraft基岩版暮色森林Wiki！ <br>
-Welcome to Twilight Forest Wiki For Minecraft Bedrock Edition!
+Welcome to Twilight Forest Wiki!
 
 想看看新鲜出炉的[更新日志](https://github.com/2190303755/TwilightForest/wiki/更新日志)吗？
 ***
