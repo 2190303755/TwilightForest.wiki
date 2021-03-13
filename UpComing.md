@@ -1,0 +1,36 @@
+即将到来
+- 更改
+  - 物品
+    - 再次统一本地化键名以匹配Java版
+  - 方块
+    - 活根
+      - 更改了标识符
+    - 根茎
+      - 更改了标识符
+  - 实体
+    - 迷宫史莱姆
+      - 优化内存占用
+      - 修改攻击机制以匹配Java版
+      - \[版本独有\] 当体型大于4的迷宫史莱姆死亡时只会分裂成体型为4的迷宫史莱姆
+        - \[你知道吗\] 实际上体型大于4的迷宫史莱姆只能通过修改存档生成
+    - 猪
+      - Powered by Minecraft 1.16.220
+    - 野猪
+      - Powered by Minecraft 1.16.220
+    - 牛
+      - Powered by Minecraft 1.16.220
+    - 野鹿
+      - Powered by Minecraft 1.16.220
+    - 绵羊
+      - Powered by Minecraft 1.16.100
+      - [[联动]](https://b23.tv/sGfiiA) 现在可以用钻石剪刀修剪羊毛
+    - 大角山羊
+      - Powered by Minecraft 1.16.100
+      - [[联动]](https://b23.tv/sGfiiA) 现在可以用钻石剪刀修剪羊毛
+    - 鸡
+      - Powered by Minecraft 1.16.220
+    - 企鹅
+      - Powered by Minecraft 1.16.220
+- 修复
+  - 修复了一个导致迷宫史莱姆无法攻击的漏洞
+  - 修复了一个导致激活的再现方块随机恢复为再现方块的漏洞
