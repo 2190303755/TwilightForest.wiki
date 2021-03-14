@@ -11,24 +11,11 @@ ReAlpha 1.0.1
 **** 切换武器不再依赖动画控制器
 *** 木匠
 **** 完全移除
-*** 猪
+*** 猪<br>野猪<br>牛<br>野鹿<br>鸡<br>企鹅
 **** Powered by Minecraft 1.16.220
-*** 野猪
-**** Powered by Minecraft 1.16.220
-*** 牛
-**** Powered by Minecraft 1.16.220
-*** 野鹿
-**** Powered by Minecraft 1.16.220
-*** 绵羊
+*** 绵羊<br>大角山羊
 **** Powered by Minecraft 1.16.100
 **** [https://b23.tv/sGfiiA [联动]] 现在可以用钻石剪刀修剪羊毛
-*** 大角山羊
-**** Powered by Minecraft 1.16.100
-**** [https://b23.tv/sGfiiA [联动]] 现在可以用钻石剪刀修剪羊毛
-*** 鸡
-**** Powered by Minecraft 1.16.220
-*** 企鹅
-**** Powered by Minecraft 1.16.220
 ** 常规
 *** 修改了大量标识符与本地化键名
 *** 重构语言文件
