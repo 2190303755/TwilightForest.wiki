@@ -1,11 +1,11 @@
 [[images/title.png|center]]
 
-»¶Ó­À´µ½Minecraft»ùÑÒ°æÄºÉ«É­ÁÖWiki£¡<br>
+æ¬¢è¿æ¥åˆ°MinecraftåŸºå²©ç‰ˆæš®è‰²æ£®æ—Wikiï¼<br>
 Welcome to Twilight Forest Wiki!
 
-Ïë¿´¿´ĞÂÏÊ³öÂ¯µÄ[[UpdateLog|¸üĞÂÈÕÖ¾]]Âğ£¿
+æƒ³çœ‹çœ‹æ–°é²œå‡ºç‚‰çš„[[UpdateLog|æ›´æ–°æ—¥å¿—]]å—ï¼Ÿ
 
-====Add-on×÷Õß<br>Made By====
+====Add-onä½œè€…<br>Made By====
 * 2190303755
 ** [https://space.bilibili.com/436439712 Bilibili]
 ** [https://github.com/2190303755 GitHub]
@@ -13,9 +13,9 @@ Welcome to Twilight Forest Wiki!
 ** [https://space.bilibili.com/324707380 Bilibili]
 * JAVAAI00
 ** [https://space.bilibili.com/38521002 Bilibili]
-====¼¼ÊõÖ§³Ö<br>Support====
-* ·½·¨·Åº®¼Ù
+====æŠ€æœ¯æ”¯æŒ<br>Support====
+* æ–¹æ³•æ”¾å¯’å‡
 ** [https://space.bilibili.com/1833082 Bilibili]
 ** [https://github.com/MiemieMethod GitHub]
-====Ææ¹ÖµÄ¹ã¸æ<br>Advertisements====
-* [https://b23.tv/sGfiiA ÁúÆïÊ¿](Dragon Mounts For Minecraft Bedrock Edition)
+====å¥‡æ€ªçš„å¹¿å‘Š<br>Advertisements====
+* [https://b23.tv/sGfiiA é¾™éª‘å£«](Dragon Mounts For Minecraft Bedrock Edition)
